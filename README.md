@@ -64,41 +64,29 @@
 ---
 
 
-### 📊 Telemetry & Live Contributions
-
-<div align="center">
-
-<!-- GitHub Streak Stats -->
-<img src="https://streak-stats.demolab.com?user=gowripriya521&theme=tokyonight&border=00ffcc&background=0d1117&fire=00ffcc&ring=38bdf8&currStreakLabel=00ffcc" alt="Streak Stats" width="48%" />
-<br/><br/>
-<!-- Top Languages Card -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gowripriya521&layout=compact&langs_count=6&exclude_repo=gowripriya521&theme=tokyonight&border_color=00ffcc&bg_color=0d1117&title_color=00ffcc&text_color=e2e8f0&hide_border=false&cache_seconds=3600" alt="Top Languages" width="38%" />
-</div>
-"
-
 
 ### 📊 Telemetry & Live Contributions
 
 <div align="center">
 
-<!-- GitHub Stats Card -->
-<img src="https://github-stats-extended.vercel.app/api?username=gowripriya521&show_icons=true&include_all_commits=true&theme=tokyonight&border_color=00ffcc&bg_color=0d1117&title_color=00ffcc&text_color=e2e8f0&icon_color=00ffcc&hide_border=false" 
-     alt="Gowri Priya's GitHub Stats" 
-     width="48%" />
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="https://github-stats-extended.vercel.app/api?username=gowripriya521&show_icons=true&theme=tokyonight&border_color=00ffcc&bg_color=0d1117&title_color=00ffcc&text_color=e2e8f0&icon_color=00ffcc&hide_border=false" alt="GitHub Stats" width="100%" />
+</td>
 
-<!-- GitHub Streak Stats -->
-<img src="https://streak-stats.demolab.com?user=gowripriya521&theme=tokyonight&border=00ffcc&background=0d1117&fire=00ffcc&ring=38bdf8&currStreakLabel=00ffcc" 
-     alt="Streak Stats" 
-     width="48%" />
+<td align="center" width="33%">
+<img src="https://streak-stats.demolab.com?user=gowripriya521&theme=tokyonight&border=00ffcc&background=0d1117&fire=00ffcc&ring=38bdf8&currStreakLabel=00ffcc" alt="GitHub Streak" width="100%" />
+</td>
 
-<br/><br/>
-
-<!-- Top Languages Card -->
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gowripriya521&layout=compact&langs_count=6&exclude_repo=gowripriya521&theme=tokyonight&border_color=00ffcc&bg_color=0d1117&title_color=00ffcc&text_color=e2e8f0&hide_border=false" 
-     alt="Top Languages" 
-     width="38%" />
+<td align="center" width="33%">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gowripriya521&layout=compact&langs_count=6&theme=tokyonight&border_color=00ffcc&bg_color=0d1117&title_color=00ffcc&text_color=e2e8f0&hide_border=false" alt="Top Languages" width="100%" />
+</td>
+</tr>
+</table>
 
 </div>
+
 
 
 #### 🐍 Activity Matrix & Contribution Telemetry

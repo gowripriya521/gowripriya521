@@ -95,7 +95,7 @@
   <!-- Self-Hosted SVG: Activity Graph -->
   <img src="https://raw.githubusercontent.com/gowripriya521/gowripriya521/main/assets/live-matrix-graph.svg" alt="Live Activity Matrix" width="100%" />
 </div>
----
+
 
 ### 🛠️ Tech Stack & Architecture
 
@@ -110,7 +110,7 @@
 
 </div>
 
----
+
 
 ### 🧠 Domain Focus & Core Competencies
 

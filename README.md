@@ -96,6 +96,14 @@
   <img src="https://raw.githubusercontent.com/gowripriya521/gowripriya521/main/assets/live-matrix-graph.svg" alt="Live Activity Matrix" width="100%" />
 </div>
 
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/gowripriya521/gowripriya521/main/assets/activity-graph.svg"
+    alt="Gowri Priya's GitHub Contribution Activity"
+    width="100%"
+  />
+</div>
+
 
 ### 🛠️ Tech Stack & Architecture
 

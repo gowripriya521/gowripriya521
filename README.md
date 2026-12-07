@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center">      
 
 <img src="assets/neon-dashboard.svg" width="100%" alt="Animated neon developer dashboard" />
 

@@ -1,5 +1,5 @@
 <div align="center">                                   
-
+ 
 <img src="assets/neon-dashboard.svg" width="100%" alt="Animated neon developer dashboard" />
                                      
 <a href="https://github.com/gowripriya521">

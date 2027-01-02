@@ -10,7 +10,7 @@
  
 ---    
 
-### 🖥️ `SYSTEM.INFO` & Visual Terminal HUD
+### 🖥️ `SYSTEM.INFO` & Visual Terminal HUD 
 
 <table>
   <tr>
